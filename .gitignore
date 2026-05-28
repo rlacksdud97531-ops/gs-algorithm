@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+
+# Data files
+*.npy
+*.npz
+
+# Generated images
+reconstruction.png
+phase_hologram.png
+
+# macOS
+.DS_Store
+
+# Streamlit
+.streamlit/
